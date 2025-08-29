@@ -1,0 +1,531 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inconsolata", monospace;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+
+  padding: 1rem;
+  margin: 0;
+  height: 100vh;
+  background-color: black;
+  background-image: 
+    url(pattern-squiggly-line-bottom-desktop.svg),
+    url(pattern-lines.svg),
+    url(pattern-squiggly-line-top.svg),
+    url(pattern-circle.svg),
+    url(pattern-circle.svg),
+    url(background-desktop.png);
+  background-repeat: no-repeat, no-repeat, no-repeat;
+  background-size: auto, auto, auto, auto, auto, cover;
+  background-position: left bottom, center, right 70px, 50px -70px, 80% 60%;
+}
+
+/* -------- main -------- */
+.main,
+.main2 {
+  margin-top: 0.2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+h1 {
+  margin-top: 1.3rem;
+  text-align: center;
+  color: hsl(0, 0%, 100%);
+  font-size: 3rem;
+}
+
+.conf {
+  display: inline;
+}
+.year {
+  display: block;
+  margin-left: 80px;
+}
+
+p {
+  text-align: center;
+  margin-top: 0.8rem;
+  font-size: 1.2rem;
+  color: hsl(252, 6%, 83%);
+}
+
+.form {
+  margin-top: 2rem;
+  color: hsl(252, 6%, 83%);
+}
+
+/* -------- upload -------- */
+.upload-container {
+  text-align: center;
+}
+
+.upload-box {
+  border: 2px dashed hsl(245, 19%, 35%);
+  border-radius: 12px;
+  padding: 1rem;
+  width: 22.5rem;
+  background: rgba(255, 255, 255, 0.083);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.upload-box p {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.upload-box input {
+  display: none;
+}
+
+.upload-info {
+  margin-top: 10px;
+  font-size: 12px;
+  color: hsl(245, 15%, 58%);
+  text-align: left;
+}
+
+.preview {
+  margin-top: 10px;
+  display: none;
+}
+
+.preview img {
+  max-width: 100px;
+  border-radius: 50%;
+  margin-top: 10px;
+}
+
+h4 {
+  text-align: left;
+}
+
+.input {
+  margin-top: 0.5rem;
+}
+
+.icon_border img {
+  height: 2.5rem;
+  width: auto;
+  padding: 0.6rem;
+  border-radius: 12px;
+  background-color: hsl(245, 19%, 35%);
+}
+
+.allInput {
+  width: 100%;
+  height: 2.5rem;
+  background-color: rgba(255, 255, 255, 0.05);
+  border: 1.5px solid hsl(245, 19%, 45%);
+  border-radius: 10px;
+}
+
+.box {
+  margin-bottom: 1.3rem;
+}
+
+/* -------- button -------- */
+button {
+  font-family: "Inconsolata", monospace;
+  font-optical-sizing: auto;
+  /* font-weight: <weight>; */  /* <-- ye remove kar sakta hai */
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+
+  width: 100%;
+  height: 2.5rem;
+  border-radius: 10px;
+  background-color: hsl(7, 88%, 67%);
+  color: hsl(248, 70%, 10%);
+  font-size: 1.1rem;
+  font-weight: 800;
+  border: none;
+}
+
+button:hover {
+  cursor: pointer;
+  background-color: hsl(7, 71%, 60%);
+  border-bottom: 3px solid hsl(7, 88%, 67%);
+}
+
+button:focus {
+  cursor: pointer;
+  box-shadow: 
+    0 0 0 3px black,     /* outer black border */
+    0 0 0 4px white;     /* inner white border */
+}
+
+/* -------- input -------- */
+input:hover {
+  cursor: pointer;
+  background-color: hsla(245, 19%, 35%, 0.766);
+}
+
+.allInput::placeholder {
+  color: hsl(245, 15%, 58%);
+  padding-left: 0.2rem;
+  font-size: 0.85rem;
+  font-family: "Inconsolata", monospace;
+}
+
+input:focus {
+  outline: none;
+  box-shadow: 
+    0 0 0 3px hsl(248, 70%, 10%),
+    0 0 0 4px hsl(243, 25%, 70%);
+}
+
+.upload-box:focus {
+  box-shadow: 
+    0 0 0 3px hsl(248, 70%, 10%),
+    0 0 0 4px hsl(243, 25%, 70%);
+}
+
+.upload-box:hover {
+  background-color: hsl(245, 19%, 35%, 0.7);
+  border: 2px dashed hsl(244, 18%, 48%);
+}
+
+.upload-box:hover .icon_border img {
+  border: 2px solid hsl(244, 18%, 48%);
+}
+
+.input {
+  font-family: "Inconsolata", monospace;
+  padding-left: 0.8rem;
+  color: hsl(252, 6%, 83%);
+  font-size: 0.9rem;
+}
+
+/* -------- avatar -------- */
+#pic {
+  width: 2.5rem;
+  height: 2.5rem;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.one {
+  display: block;
+}
+.two {
+  display: none;
+}
+.two span {
+  color: hsl(243, 17%, 78%);
+  font-size: 0.75rem;
+  background-color: hsl(245, 19%, 35%);
+  padding: 0.2rem 0.39rem;
+  border-radius: 4px;
+}
+.two .icon_border {
+  margin-bottom: 1rem;
+}
+.two img {
+  padding: 0;
+  border: 1.5px solid hsl(245, 19%, 61%);
+}
+
+.err1,
+.err2 {
+  display: none;
+  color: hsla(7, 88%, 67%, 0.551);
+}
+
+/* -------- main2 -------- */
+.main2 {
+  display: none;
+  justify-content: center;
+  align-items: center;
+}
+
+#logo {
+  margin-bottom: 1.5rem;
+}
+
+#name {
+  background: linear-gradient(90deg, hsl(7, 86%, 67%), hsl(0, 0%, 100%));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+
+.main2 p {
+  margin-top: 1.5rem;
+  line-height: 1.5rem;
+  font-size: 1.2rem;
+}
+
+#emailId {
+  color: #db7972;
+}
+
+.ticket {
+  width: 30rem;
+}
+
+.ticketBox {
+  position: relative;
+  display: inline-block;
+  margin-top: 6rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.ticket_Text {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  top: 50%;
+  left: 42%;
+  display: flex;
+  flex-direction: column;
+  padding: 1.4rem;
+  width: 25rem;
+}
+
+#avatar {
+  height: 4rem;
+  width: 4rem;
+  border-radius: 8px;
+}
+
+.user_info {
+  display: flex;
+  margin-top: 4.2rem;
+}
+
+.usergit {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 0.5rem;
+}
+
+.user {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  margin-left: 0.9rem;
+}
+
+.location {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+}
+
+.location img {
+  height: 2.2rem;
+}
+
+#date {
+  margin-top: 0.5rem;
+  margin-left: 3.4rem;
+  font-size: 1rem;
+  color: hsla(247, 19%, 74%, 0.958);
+}
+
+#nameuser {
+  font-size: 1.6rem;
+  color: hsl(0, 0%, 100%);
+  font-weight: 500;
+  letter-spacing: -1px;
+}
+
+#username1 {
+  margin-left: 0.3rem;
+  color: hsla(247, 19%, 74%, 0.981);
+  font-size: 1rem;
+}
+
+.usergit img {
+  height: 1.3rem;
+  width: 1.3rem;
+}
+
+#code {
+  font-size: 1.2rem;
+  position: absolute;
+  top: 35%;
+  right: -11.2%;
+  writing-mode: vertical-rl;
+  color: hsl(245, 15%, 58%);
+}
+
+#thirdP {
+  display: block;
+}
+#cong {
+  display: block;
+}
+
+/* -------- media queries -------- */
+@media (max-width: 1024px) {
+  body {
+    background-color: black;
+    background-image: 
+      url(pattern-squiggly-line-bottom-mobile-tablet.svg),
+      url(pattern-lines.svg),
+      url(pattern-squiggly-line-top.svg),
+      url(pattern-circle.svg),
+      url(pattern-circle.svg),
+      url(background-tablet.png);
+    background-repeat: no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, no-repeat;
+    background-size: 35rem auto, auto, 23rem auto, 12rem auto, 11rem auto, cover;
+    background-position: left bottom, center, right 0px, 50px -70px, 80% 60%;
+  }
+}
+
+@media (max-width: 767px) {
+  body {
+    height: 100vh;
+  }
+
+  h1 {
+    font-size: 2.9rem;
+  }
+
+  .main2 h1 {
+    font-size: 2.3rem;
+  }
+
+  .main2 p {
+    font-size: 1rem;
+  }
+
+  .conf,
+  .year {
+    display: inline;
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 570px) {
+  body {
+    height: 100vh;
+    background-color: black;
+    background-image: 
+      url(pattern-squiggly-line-bottom-mobile-tablet.svg),
+      url(pattern-lines.svg),
+      url(pattern-squiggly-line-top.svg),
+      url(pattern-circle.svg),
+      url(pattern-circle.svg),
+      url(background-mobile.png);
+    background-repeat: no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, no-repeat;
+    background-size: 20rem auto, auto, 8rem auto, 7rem auto, 7rem auto, cover;
+    background-position: left bottom, center, right 0px, -20px -30px, 110% 60%;
+  }
+
+  .ticket_Text {
+    width: 15rem;
+    top: 50%;
+    left: 34%;
+  }
+
+  .location img {
+    height: 1.7rem;
+  }
+
+  .user_info {
+    margin-top: 1rem;
+  }
+
+  #date {
+    font-size: 0.7rem;
+    margin-left: 2.8rem;
+  }
+
+  .main2 p {
+    font-size: 1.11rem;
+  }
+
+  #code {
+    top: 33%;
+    right: -33%;
+  }
+
+  #logo img {
+    margin-top: 0.8rem;
+    height: 1.6rem;
+    width: auto;
+  }
+
+  #cong {
+    display: inline;
+  }
+
+  #logo_main {
+    height: 1.5rem;
+  }
+
+  h1 {
+    font-size: 1.7rem;
+  }
+
+  .main2 h1 {
+    margin-top: 0.5rem;
+    font-size: 1.8rem;
+  }
+
+  .ticket {
+    width: 21rem;
+  }
+
+  #avatar {
+    height: 3rem;
+    width: 3rem;
+  }
+
+  .user_info {
+    margin-top: 2rem;
+  }
+
+  #nameuser {
+    font-size: 1.2rem;
+  }
+
+  .upload-box {
+    width: auto;
+  }
+
+  .upload-info {
+    font-size: 0.6rem;
+  }
+
+  .user {
+    margin-left: 0.5rem;
+  }
+
+  #username1 {
+    font-size: 0.82rem;
+    margin-left: 0.1rem;
+  }
+
+  .usergit {
+    margin-top: 0.2rem;
+  }
+
+  .usergit img {
+    height: 1.1rem;
+  }
+
+  .upload-box p {
+    margin: 0.2rem 1rem;
+  }
+
+  #thirdP {
+    display: inline;
+  }
+}

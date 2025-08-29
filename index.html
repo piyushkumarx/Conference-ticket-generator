@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&display=swap" rel="stylesheet">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Conference ticket generator</title>
+</head>
+<body>
+
+  <div class="main">
+
+    <span>
+      <img id="logo_main" src="logo-full.svg" alt="logo-full">
+    </span>
+
+    <div>
+      <h1>
+        Your Journey to Coding 
+        <span class="conf">Conf</span>
+        <span class="year">2025 Starts Here!</span>
+      </h1>
+      <p>Secure your spot at next year's biggest coding conference.</p>
+    </div>
+
+    <div class="form">
+
+      <div class="upload-container box">
+        <h4>Upload Avatar</h4>
+
+        <div class="upload-box input one" id="dropArea">
+          <input type="file" id="fileInput" accept="image/png, image/jpeg" />
+          <div class="icon_border">
+            <img src="icon-upload.svg" alt="">
+          </div>
+          <p>Drag and drop or click to upload</p>
+        </div>
+
+        <div class="upload-box input two" id="dropArea">
+          <input type="file" id="fileInput" accept="image/png, image/jpeg" />
+          <div class="icon_border">
+            <img id="pic" src="" alt="">
+          </div>
+          <span id="remove"><u>Remove image</u></span>
+          <span id="change">Change image</span>
+        </div>
+
+        <div class="upload-info">ⓘ Upload your photo (JPG or PNG, max size: 500KB)</div>
+        <div class="upload-info err1">ⓘ File too Large. Please upload a photo under 500KB.</div>
+
+        <div class="preview" id="preview">
+          <p>Preview:</p>
+          <img id="previewImg" src="" alt="Preview">
+        </div>
+      </div>
+
+      <div class="box">
+        <h4>Full Name</h4>
+        <div>
+          <input type="text" class="allInput input inpt" id="full_Name">
+        </div>
+      </div>
+
+      <div class="box">
+        <h4>Email Address</h4>
+        <div>
+          <input type="text" class="allInput input inpt" id="email" placeholder="example@email.com">
+          <div class="upload-info err2">ⓘ Please enter a vaild email address.</div>
+        </div>
+      </div>
+
+      <div class="box">
+        <h4>GitHub Username</h4>
+        <div>
+          <input type="text" class="allInput input inpt" id="username" placeholder="@yourusername">
+        </div>
+      </div>
+
+      <button>Generate My Ticket</button>
+
+    </div>
+  </div>
+
+  <!-- // after -->
+
+  <div class="main2">
+
+    <span id="logo">
+      <img src="logo-full.svg" alt="logo-full">
+    </span>
+
+    <div>
+      <h1>
+        Congrats,<span id="name"> Piyush kushwah</span>!
+        <span id="cong">Your ticket is ready.</span>
+      </h1>
+      <p>
+        We've emailed your ticket to<br>
+        <span id="emailId">example@gmail.com</span>
+        and will send updates in <span id="thirdP">the run up to the event.</span>
+      </p>
+    </div>
+
+    <div class="ticketBox">
+      <img class="ticket" src="pattern-ticket.svg" alt="ticket">
+
+      <div class="ticket_Text">
+
+        <div class="location">
+          <img src="logo-full.svg" alt="">
+          <span id="date">Jan 31, 2025 / Austin, TX</span>
+        </div>
+
+        <div class="user_info">
+          <img id="avatar" src="image-avatar.jpg" alt="">
+          <div class="user">
+            <span id="nameuser">Jonatan Kristof</span>
+            <div class="usergit">
+              <img src="icon-github.svg" alt="">
+              <span id="username1">@Jonatankristof0101</span>
+            </div>
+          </div>
+        </div>
+
+        <span id="code">#01609</span>
+
+      </div>
+    </div>
+
+  </div>
+  
+  <script src="app.js"></script>
+</body>
+</html>
